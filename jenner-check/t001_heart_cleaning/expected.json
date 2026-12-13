@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-12-13T09:35:00Z",
+  "_captured_run_id": "r_4b41f5abce4344a48dd4a090cf0522b7",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set CASUSER.HEART_CLEAN has 30 observations and 21 variables.",
+    "NOTE: The data set CASUSER.HEART1 has 30 observations and 18 variables.",
+    "NOTE: PROC GRADBOOST: the model store CASUSER.GRADBOOST_MODEL was written."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

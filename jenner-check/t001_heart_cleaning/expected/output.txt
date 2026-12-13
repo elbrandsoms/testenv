@@ -1,0 +1,1425 @@
+                                                   The Jenner System               09:31 Sunday, December 13, 2026     1
+
+                                                  The MEANS Procedure
+
+                                          Variable                 N    N Miss
+                                          ------------------------------------
+                                          Age                     30         0
+                                          RestingBP               30         0
+                                          Cholesterol             30         0
+                                          FastingBS               30         0
+                                          MaxHR                   30         0
+                                          Oldpeak                 30         0
+                                          HeartDisease            30         0
+                                          RestingECG_dummy        30         0
+                                          RestingECG_dummy1       30         0
+                                          RestingECG_dummy2       30         0
+                                          ST_Slope_dummy          30         0
+                                          ST_Slope_dummy1         30         0
+                                          ST_Slope_dummy2         30         0
+                                          ChestPainType_Dummy     30         0
+                                          ChestPainType_Dummy1    30         0
+                                          ChestPainType_Dummy2    30         0
+                                          ------------------------------------
+
+                                                   The Jenner System               09:31 Sunday, December 13, 2026     2
+
+                                                  The MEANS Procedure
+
+               Variable                 N            Mean         Std Dev         Minimum         Maximum
+               ------------------------------------------------------------------------------------------
+               Age                     30      52.9666667      10.5454136      36.0000000      74.0000000
+               RestingBP               30     136.8333333      22.0861688     101.0000000     170.0000000
+               Cholesterol             30     167.2666667      83.3947544      31.0000000     300.0000000
+               FastingBS               30       0.6000000       0.4982729       0.0000000       1.0000000
+               MaxHR                   30     134.3666667      23.0613624      90.0000000     178.0000000
+               Oldpeak                 30       1.6133333       1.1793433       0.0000000       3.9000000
+               HeartDisease            30       0.5333333       0.5074163       0.0000000       1.0000000
+               RestingECG_dummy        30       0.4666667       0.5074163       0.0000000       1.0000000
+               RestingECG_dummy1       30       0.3666667       0.4901325       0.0000000       1.0000000
+               RestingECG_dummy2       30       0.1666667       0.3790490       0.0000000       1.0000000
+               ST_Slope_dummy          30       0.3333333       0.4794633       0.0000000       1.0000000
+               ST_Slope_dummy1         30       0.2666667       0.4497764       0.0000000       1.0000000
+               ST_Slope_dummy2         30       0.4000000       0.4982729       0.0000000       1.0000000
+               ChestPainType_Dummy     30       0.3000000       0.4660916       0.0000000       1.0000000
+               ChestPainType_Dummy1    30       0.2000000       0.4068381       0.0000000       1.0000000
+               ChestPainType_Dummy2    30       0.2000000       0.4068381       0.0000000       1.0000000
+               ------------------------------------------------------------------------------------------
+
+                                                   The Jenner System               09:31 Sunday, December 13, 2026     3
+
+                                                The UNIVARIATE Procedure
+                                                     Variable:  Age
+
+                                                        Moments
+
+                            N                          30    Sum Weights                 30
+                            Mean               52.9666667    Sum Observations          1589
+                            Std Deviation      10.5454136    Variance            111.205747
+                            Skewness           0.43506311    Kurtosis             -0.504806
+                            Uncorrected SS          87389    Corrected SS        3224.96667
+                            Coeff Variation    19.9095284    Std Error Mean      1.92532029
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     52.96667     Std Deviation           10.54541
+                                 Median   51.00000     Variance               111.20575
+                                 Mode     42.00000     Range                   38.00000
+                                                       Interquartile Range     15.00000
+
+     Note: The mode displayed is the smallest of 3 modes with a count of 3.
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  27.51057    Pr > |t|    <.0001
+                                    Sign           M        15    Pr >= |M|   <.0001
+                                    Signed Rank    S     232.5    Pr >= |S|   <.0001
+
+
+                                                  Tests for Normality
+ 
+                              Test                  --Statistic---    ------p Value------
+
+                              Shapiro-Wilk          W     0.950925    Pr < W       0.1790
+                              Kolmogorov-Smirnov    D     0.107305    Pr > D      >0.1500
+                              Cramer-von Mises      W-Sq  0.062988    Pr > W-Sq   >0.2500
+                              Anderson-Darling      A-Sq  0.464759    Pr > A-Sq    0.2417
+
+                                                Quantiles (Definition 5)
+
+                                                Level       Quantile
+                                                ----------  --------
+                                                100% Max          74
+                                                99%               74
+                                                95%               72
+                                                90%               71
+                                                75% Q3            58
+                                                50% Median        51
+                                                25% Q1            43
+                                                10%               41
+                                                5%                37
+                                                1%                36
+                                                0% Min            36
+
+                                                  Extreme Observations         
+
+                                               Lowest             Highest
+                                            Value       Obs     Value       Obs
+                                         --------  --------  --------  --------
+                                               36        26        65         2
+                                               37        22        70        17
+                                               41        29        72         5
+                                               41         8        72        27
+                                               42        20        74        21
+
+
+                                                The UNIVARIATE Procedure
+                                                  Variable:  RestingBP
+
+                                                        Moments
+
+                            N                          30    Sum Weights                 30
+                            Mean               136.833333    Sum Observations          4105
+                            Std Deviation      22.0861688    Variance            487.798851
+                            Skewness           -0.2554264    Kurtosis            -1.2710698
+                            Uncorrected SS         575847    Corrected SS        14146.1667
+                            Coeff Variation    16.1409272    Std Error Mean      4.03236428
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     136.8333     Std Deviation           22.08617
+                                 Median   140.0000     Variance               487.79885
+                                 Mode     160.0000     Range                   69.00000
+                                                       Interquartile Range     40.00000
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  33.93377    Pr > |t|    <.0001
+                                    Sign           M        15    Pr >= |M|   <.0001
+                                    Signed Rank    S     232.5    Pr >= |S|   <.0001
+
+
+                                                  Tests for Normality
+ 
+                              Test                  --Statistic---    ------p Value------
+
+                              Shapiro-Wilk          W     0.928644    Pr < W       0.0452
+                              Kolmogorov-Smirnov    D     0.120532    Pr > D      >0.1500
+                              Cramer-von Mises      W-Sq  0.088632    Pr > W-Sq    0.1552
+                              Anderson-Darling      A-Sq  0.643717    Pr > A-Sq    0.0874
+
+                                                Quantiles (Definition 5)
+
+                                                Level       Quantile
+                                                ----------  --------
+                                                100% Max         170
+                                                99%              170
+                                                95%              166
+                                                90%              163
+                                                75% Q3           158
+                                                50% Median       140
+                                                25% Q1           118
+                                                10%              104
+                                                5%               102
+                                                1%               101
+                                                0% Min           101
+
+                                                  Extreme Observations         
+
+                                               Lowest             Highest
+                                            Value       Obs     Value       Obs
+                                         --------  --------  --------  --------
+                                              101        10       160        21
+                                              102        11       161         6
+                                              103         5       165        18
+                                              105        24       166         9
+                                              106        19       170        29
+
+
+                                                The UNIVARIATE Procedure
+                                                 Variable:  Cholesterol
+
+                                                        Moments
+
+                            N                          30    Sum Weights                 30
+                            Mean               167.266667    Sum Observations          5018
+                            Std Deviation      83.3947544    Variance            6954.68506
+                            Skewness             -0.00185    Kurtosis            -1.0847523
+                            Uncorrected SS        1041030    Corrected SS        201685.867
+                            Coeff Variation    49.8573661    Std Error Mean      15.2257294
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     167.2667     Std Deviation           83.39475
+                                 Median   166.5000     Variance                    6955
+                                 Mode           .      Range                  269.00000
+                                                       Interquartile Range    122.00000
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  10.98579    Pr > |t|    <.0001
+                                    Sign           M        15    Pr >= |M|   <.0001
+                                    Signed Rank    S     232.5    Pr >= |S|   <.0001
+
+
+                                                  Tests for Normality
+ 
+                              Test                  --Statistic---    ------p Value------
+
+                              Shapiro-Wilk          W     0.950995    Pr < W       0.1797
+                              Kolmogorov-Smirnov    D     0.094401    Pr > D      >0.1500
+                              Cramer-von Mises      W-Sq  0.036617    Pr > W-Sq   >0.2500
+                              Anderson-Darling      A-Sq  0.348023    Pr > A-Sq   >0.2500
+
+                                                Quantiles (Definition 5)
+
+                                                Level       Quantile
+                                                ----------  --------
+                                                100% Max       300.0
+                                                99%            300.0
+                                                95%            297.0
+                                                90%            287.0
+                                                75% Q3         223.0
+                                                50% Median     166.5
+                                                25% Q1         101.0
+                                                10%             51.5
+                                                5%              43.0
+                                                1%              31.0
+                                                0% Min          31.0
+
+                                                  Extreme Observations         
+
+                                               Lowest             Highest
+                                            Value       Obs     Value       Obs
+                                         --------  --------  --------  --------
+                                               31        11       274        25
+                                               43        15       284        30
+                                               45         6       290        16
+                                               58        19       297         1
+                                               62        26       300         7
+
+
+                                                The UNIVARIATE Procedure
+                                                  Variable:  FastingBS
+
+                                                        Moments
+
+                            N                          30    Sum Weights                 30
+                            Mean                      0.6    Sum Observations            18
+                            Std Deviation      0.49827288    Variance            0.24827586
+                            Skewness           -0.4300569    Kurtosis            -1.9499559
+                            Uncorrected SS             18    Corrected SS               7.2
+                            Coeff Variation    83.0454799    Std Error Mean      0.09097177
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     0.600000     Std Deviation            0.49827
+                                 Median   1.000000     Variance                 0.24828
+                                 Mode     1.000000     Range                    1.00000
+                                                       Interquartile Range      1.00000
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  6.595453    Pr > |t|    <.0001
+                                    Sign           M         9    Pr >= |M|   <.0001
+                                    Signed Rank    S      85.5    Pr >= |S|   <.0001
+
+
+                                                  Tests for Normality
+ 
+                              Test                  --Statistic---    ------p Value------
+
+                              Shapiro-Wilk          W     0.623559    Pr < W       <.0001
+                              Kolmogorov-Smirnov    D     0.388947    Pr > D      <0.0100
+                              Cramer-von Mises      W-Sq  0.930616    Pr > W-Sq   <0.0050
+                              Anderson-Darling      A-Sq  5.516820    Pr > A-Sq   <0.0050
+
+                                                Quantiles (Definition 5)
+
+                                                Level       Quantile
+                                                ----------  --------
+                                                100% Max           1
+                                                99%                1
+                                                95%                1
+                                                90%                1
+                                                75% Q3             1
+                                                50% Median         1
+                                                25% Q1             0
+                                                10%                0
+                                                5%                 0
+                                                1%                 0
+                                                0% Min             0
+
+                                                  Extreme Observations         
+
+                                               Lowest             Highest
+                                            Value       Obs     Value       Obs
+                                         --------  --------  --------  --------
+                                                0        29         1        25
+                                                0        24         1        26
+                                                0        23         1        27
+                                                0        21         1        28
+                                                0        20         1        30
+
+
+                                                The UNIVARIATE Procedure
+                                                    Variable:  MaxHR
+
+                                                        Moments
+
+                            N                          30    Sum Weights                 30
+                            Mean               134.366667    Sum Observations          4031
+                            Std Deviation      23.0613624    Variance            531.826437
+                            Skewness            -0.262402    Kurtosis            -0.4565692
+                            Uncorrected SS         557055    Corrected SS        15422.9667
+                            Coeff Variation    17.1630085    Std Error Mean      4.21040947
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     134.3667     Std Deviation           23.06136
+                                 Median   138.0000     Variance               531.82644
+                                 Mode     138.0000     Range                   88.00000
+                                                       Interquartile Range     30.00000
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  31.91297    Pr > |t|    <.0001
+                                    Sign           M        15    Pr >= |M|   <.0001
+                                    Signed Rank    S     232.5    Pr >= |S|   <.0001
+
+
+                                                  Tests for Normality
+ 
+                              Test                  --Statistic---    ------p Value------
+
+                              Shapiro-Wilk          W     0.973722    Pr < W       0.6451
+                              Kolmogorov-Smirnov    D     0.095928    Pr > D      >0.1500
+                              Cramer-von Mises      W-Sq  0.039135    Pr > W-Sq   >0.2500
+                              Anderson-Darling      A-Sq  0.264453    Pr > A-Sq   >0.2500
+
+                                                Quantiles (Definition 5)
+
+                                                Level       Quantile
+                                                ----------  --------
+                                                100% Max       178.0
+                                                99%            178.0
+                                                95%            170.0
+                                                90%            164.0
+                                                75% Q3         152.0
+                                                50% Median     138.0
+                                                25% Q1         122.0
+                                                10%            100.5
+                                                5%              91.0
+                                                1%              90.0
+                                                0% Min          90.0
+
+                                                  Extreme Observations         
+
+                                               Lowest             Highest
+                                            Value       Obs     Value       Obs
+                                         --------  --------  --------  --------
+                                               90        23       157        27
+                                               91         1       163         3
+                                               96        18       165        25
+                                              105        26       170        24
+                                              106        21       178         8
+
+
+                                                The UNIVARIATE Procedure
+                                                   Variable:  Oldpeak
+
+                                                        Moments
+
+                            N                          30    Sum Weights                 30
+                            Mean               1.61333333    Sum Observations          48.4
+                            Std Deviation      1.17934328    Variance            1.39085057
+                            Skewness           0.40350622    Kurtosis            -1.3758685
+                            Uncorrected SS         118.42    Corrected SS        40.3346667
+                            Coeff Variation    73.0997902    Std Error Mean      0.21531764
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     1.613333     Std Deviation            1.17934
+                                 Median   1.050000     Variance                 1.39085
+                                 Mode     0.900000     Range                    3.90000
+                                                       Interquartile Range      2.30000
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  7.492806    Pr > |t|    <.0001
+                                    Sign           M      14.5    Pr >= |M|   <.0001
+                                    Signed Rank    S     217.5    Pr >= |S|   <.0001
+
+
+                                                  Tests for Normality
+ 
+                              Test                  --Statistic---    ------p Value------
+
+                              Shapiro-Wilk          W     0.890663    Pr < W       0.0050
+                              Kolmogorov-Smirnov    D     0.201650    Pr > D      <0.0100
+                              Cramer-von Mises      W-Sq  0.246909    Pr > W-Sq   <0.0050
+                              Anderson-Darling      A-Sq  1.387472    Pr > A-Sq   <0.0050
+
+                                                Quantiles (Definition 5)
+
+                                                Level       Quantile
+                                                ----------  --------
+                                                100% Max        3.90
+                                                99%             3.90
+                                                95%             3.30
+                                                90%             3.25
+                                                75% Q3          2.80
+                                                50% Median      1.05
+                                                25% Q1          0.50
+                                                10%             0.40
+                                                5%              0.20
+                                                1%              0.00
+                                                0% Min          0.00
+
+                                                  Extreme Observations         
+
+                                               Lowest             Highest
+                                            Value       Obs     Value       Obs
+                                         --------  --------  --------  --------
+                                              0.0        21       3.1        18
+                                              0.2         2       3.2        30
+                                              0.4        20       3.3         9
+                                              0.4         7       3.3        25
+                                              0.4         6       3.9        22
+
+
+                                                The UNIVARIATE Procedure
+                                                Variable:  HeartDisease
+
+                                                        Moments
+
+                            N                          30    Sum Weights                 30
+                            Mean               0.53333333    Sum Observations            16
+                            Std Deviation      0.50741626    Variance            0.25747126
+                            Skewness           -0.1407692    Kurtosis            -2.1269133
+                            Uncorrected SS             16    Corrected SS        7.46666667
+                            Coeff Variation    95.1405494    Std Error Mean      0.09264111
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     0.533333     Std Deviation            0.50742
+                                 Median   1.000000     Variance                 0.25747
+                                 Mode     1.000000     Range                    1.00000
+                                                       Interquartile Range      1.00000
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  5.756983    Pr > |t|    <.0001
+                                    Sign           M         8    Pr >= |M|   <.0001
+                                    Signed Rank    S        68    Pr >= |S|   <.0001
+
+
+                                                  Tests for Normality
+ 
+                              Test                  --Statistic---    ------p Value------
+
+                              Shapiro-Wilk          W     0.636622    Pr < W       <.0001
+                              Kolmogorov-Smirnov    D     0.354466    Pr > D      <0.0100
+                              Cramer-von Mises      W-Sq  0.861963    Pr > W-Sq   <0.0050
+                              Anderson-Darling      A-Sq  5.258539    Pr > A-Sq   <0.0050
+
+                                                Quantiles (Definition 5)
+
+                                                Level       Quantile
+                                                ----------  --------
+                                                100% Max           1
+                                                99%                1
+                                                95%                1
+                                                90%                1
+                                                75% Q3             1
+                                                50% Median         1
+                                                25% Q1             0
+                                                10%                0
+                                                5%                 0
+                                                1%                 0
+                                                0% Min             0
+
+                                                  Extreme Observations         
+
+                                               Lowest             Highest
+                                            Value       Obs     Value       Obs
+                                         --------  --------  --------  --------
+                                                0        28         1        21
+                                                0        27         1        22
+                                                0        26         1        24
+                                                0        25         1        29
+                                                0        23         1        30
+
+
+                                                The UNIVARIATE Procedure
+                                              Variable:  RestingECG_dummy
+
+                                                        Moments
+
+                            N                          30    Sum Weights                 30
+                            Mean               0.46666667    Sum Observations            14
+                            Std Deviation      0.50741626    Variance            0.25747126
+                            Skewness           0.14076918    Kurtosis            -2.1269133
+                            Uncorrected SS             14    Corrected SS        7.46666667
+                            Coeff Variation    108.732056    Std Error Mean      0.09264111
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     0.466667     Std Deviation            0.50742
+                                 Median   0.000000     Variance                 0.25747
+                                 Mode     0.000000     Range                    1.00000
+                                                       Interquartile Range      1.00000
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t   5.03736    Pr > |t|    <.0001
+                                    Sign           M         7    Pr >= |M|   0.0001
+                                    Signed Rank    S      52.5    Pr >= |S|   0.0001
+
+
+                                                  Tests for Normality
+ 
+                              Test                  --Statistic---    ------p Value------
+
+                              Shapiro-Wilk          W     0.636622    Pr < W       <.0001
+                              Kolmogorov-Smirnov    D     0.354466    Pr > D      <0.0100
+                              Cramer-von Mises      W-Sq  0.861963    Pr > W-Sq   <0.0050
+                              Anderson-Darling      A-Sq  5.258539    Pr > A-Sq   <0.0050
+
+                                                Quantiles (Definition 5)
+
+                                                Level       Quantile
+                                                ----------  --------
+                                                100% Max           1
+                                                99%                1
+                                                95%                1
+                                                90%                1
+                                                75% Q3             1
+                                                50% Median         0
+                                                25% Q1             0
+                                                10%                0
+                                                5%                 0
+                                                1%                 0
+                                                0% Min             0
+
+                                                  Extreme Observations         
+
+                                               Lowest             Highest
+                                            Value       Obs     Value       Obs
+                                         --------  --------  --------  --------
+                                                0        30         1        18
+                                                0        29         1        23
+                                                0        27         1        25
+                                                0        24         1        26
+                                                0        22         1        28
+
+
+                                                The UNIVARIATE Procedure
+                                              Variable:  RestingECG_dummy1
+
+                                                        Moments
+
+                            N                          30    Sum Weights                 30
+                            Mean               0.36666667    Sum Observations            11
+                            Std Deviation      0.49013252    Variance            0.24022989
+                            Skewness           0.58293273    Kurtosis            -1.7840055
+                            Uncorrected SS             11    Corrected SS        6.96666667
+                            Coeff Variation    133.672505    Std Error Mean      0.08948555
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     0.366667     Std Deviation            0.49013
+                                 Median   0.000000     Variance                 0.24023
+                                 Mode     0.000000     Range                    1.00000
+                                                       Interquartile Range      1.00000
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  4.097496    Pr > |t|    0.0003
+                                    Sign           M       5.5    Pr >= |M|   0.0010
+                                    Signed Rank    S        33    Pr >= |S|   0.0010
+
+
+                                                  Tests for Normality
+ 
+                              Test                  --Statistic---    ------p Value------
+
+                              Shapiro-Wilk          W     0.611913    Pr < W       <.0001
+                              Kolmogorov-Smirnov    D     0.406133    Pr > D      <0.0100
+                              Cramer-von Mises      W-Sq  0.990231    Pr > W-Sq   <0.0050
+                              Anderson-Darling      A-Sq  5.743497    Pr > A-Sq   <0.0050
+
+                                                Quantiles (Definition 5)
+
+                                                Level       Quantile
+                                                ----------  --------
+                                                100% Max           1
+                                                99%                1
+                                                95%                1
+                                                90%                1
+                                                75% Q3             1
+                                                50% Median         0
+                                                25% Q1             0
+                                                10%                0
+                                                5%                 0
+                                                1%                 0
+                                                0% Min             0
+
+                                                  Extreme Observations         
+
+                                               Lowest             Highest
+                                            Value       Obs     Value       Obs
+                                         --------  --------  --------  --------
+                                                0        28         1        21
+                                                0        26         1        22
+                                                0        25         1        27
+                                                0        24         1        29
+                                                0        23         1        30
+
+
+                                                The UNIVARIATE Procedure
+                                              Variable:  RestingECG_dummy2
+
+                                                        Moments
+
+                            N                          30    Sum Weights                 30
+                            Mean               0.16666667    Sum Observations             5
+                            Std Deviation      0.37904902    Variance            0.14367816
+                            Skewness           1.88441514    Kurtosis            1.65714286
+                            Uncorrected SS              5    Corrected SS        4.16666667
+                            Coeff Variation    227.429413    Std Error Mean      0.06920457
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     0.166667     Std Deviation            0.37905
+                                 Median   0.000000     Variance                 0.14368
+                                 Mode     0.000000     Range                    1.00000
+                                                       Interquartile Range      0.00000
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  2.408319    Pr > |t|    0.0226
+                                    Sign           M       2.5    Pr >= |M|   0.0625
+                                    Signed Rank    S       7.5    Pr >= |S|   0.0625
+
+
+                                                  Tests for Normality
+ 
+                              Test                  --Statistic---    ------p Value------
+
+                              Shapiro-Wilk          W     0.452162    Pr < W       <.0001
+                              Kolmogorov-Smirnov    D     0.503255    Pr > D      <0.0100
+                              Cramer-von Mises      W-Sq  1.669837    Pr > W-Sq   <0.0050
+                              Anderson-Darling      A-Sq  8.464836    Pr > A-Sq   <0.0050
+
+                                                Quantiles (Definition 5)
+
+                                                Level       Quantile
+                                                ----------  --------
+                                                100% Max           1
+                                                99%                1
+                                                95%                1
+                                                90%                1
+                                                75% Q3             0
+                                                50% Median         0
+                                                25% Q1             0
+                                                10%                0
+                                                5%                 0
+                                                1%                 0
+                                                0% Min             0
+
+                                                  Extreme Observations         
+
+                                               Lowest             Highest
+                                            Value       Obs     Value       Obs
+                                         --------  --------  --------  --------
+                                                0        30         1         3
+                                                0        29         1         4
+                                                0        28         1        11
+                                                0        27         1        12
+                                                0        26         1        24
+
+
+                                                The UNIVARIATE Procedure
+                                               Variable:  ST_Slope_dummy
+
+                                                        Moments
+
+                            N                          30    Sum Weights                 30
+                            Mean               0.33333333    Sum Observations            10
+                            Std Deviation       0.4794633    Variance            0.22988506
+                            Skewness           0.74488049    Kurtosis            -1.5535714
+                            Uncorrected SS             10    Corrected SS        6.66666667
+                            Coeff Variation     143.83899    Std Error Mean      0.08753762
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     0.333333     Std Deviation            0.47946
+                                 Median   0.000000     Variance                 0.22989
+                                 Mode     0.000000     Range                    1.00000
+                                                       Interquartile Range      1.00000
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  3.807887    Pr > |t|    0.0007
+                                    Sign           M         5    Pr >= |M|   0.0020
+                                    Signed Rank    S      27.5    Pr >= |S|   0.0020
+
+
+                                                  Tests for Normality
+ 
+                              Test                  --Statistic---    ------p Value------
+
+                              Shapiro-Wilk          W     0.596627    Pr < W       <.0001
+                              Kolmogorov-Smirnov    D     0.423209    Pr > D      <0.0100
+                              Cramer-von Mises      W-Sq  1.066235    Pr > W-Sq   <0.0050
+                              Anderson-Darling      A-Sq  6.035728    Pr > A-Sq   <0.0050
+
+                                                Quantiles (Definition 5)
+
+                                                Level       Quantile
+                                                ----------  --------
+                                                100% Max           1
+                                                99%                1
+                                                95%                1
+                                                90%                1
+                                                75% Q3             1
+                                                50% Median         0
+                                                25% Q1             0
+                                                10%                0
+                                                5%                 0
+                                                1%                 0
+                                                0% Min             0
+
+                                                  Extreme Observations         
+
+                                               Lowest             Highest
+                                            Value       Obs     Value       Obs
+                                         --------  --------  --------  --------
+                                                0        30         1        19
+                                                0        29         1        20
+                                                0        28         1        21
+                                                0        26         1        23
+                                                0        25         1        27
+
+
+                                                The UNIVARIATE Procedure
+                                               Variable:  ST_Slope_dummy1
+
+                                                        Moments
+
+                            N                          30    Sum Weights                 30
+                            Mean               0.26666667    Sum Observations             8
+                            Std Deviation      0.44977645    Variance            0.20229885
+                            Skewness           1.11166337    Kurtosis            -0.8238636
+                            Uncorrected SS              8    Corrected SS        5.86666667
+                            Coeff Variation    168.666167    Std Error Mean      0.08211757
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     0.266667     Std Deviation            0.44978
+                                 Median   0.000000     Variance                 0.20230
+                                 Mode     0.000000     Range                    1.00000
+                                                       Interquartile Range      1.00000
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  3.247377    Pr > |t|    0.0029
+                                    Sign           M         4    Pr >= |M|   0.0078
+                                    Signed Rank    S        18    Pr >= |S|   0.0078
+
+
+                                                  Tests for Normality
+ 
+                              Test                  --Statistic---    ------p Value------
+
+                              Shapiro-Wilk          W     0.553988    Pr < W       <.0001
+                              Kolmogorov-Smirnov    D     0.456705    Pr > D      <0.0100
+                              Cramer-von Mises      W-Sq  1.265253    Pr > W-Sq   <0.0050
+                              Anderson-Darling      A-Sq  6.817653    Pr > A-Sq   <0.0050
+
+                                                Quantiles (Definition 5)
+
+                                                Level       Quantile
+                                                ----------  --------
+                                                100% Max           1
+                                                99%                1
+                                                95%                1
+                                                90%                1
+                                                75% Q3             1
+                                                50% Median         0
+                                                25% Q1             0
+                                                10%                0
+                                                5%                 0
+                                                1%                 0
+                                                0% Min             0
+
+                                                  Extreme Observations         
+
+                                               Lowest             Highest
+                                            Value       Obs     Value       Obs
+                                         --------  --------  --------  --------
+                                                0        30         1        12
+                                                0        27         1        24
+                                                0        25         1        26
+                                                0        23         1        28
+                                                0        22         1        29
+
+
+                                                The UNIVARIATE Procedure
+                                               Variable:  ST_Slope_dummy2
+
+                                                        Moments
+
+                            N                          30    Sum Weights                 30
+                            Mean                      0.4    Sum Observations            12
+                            Std Deviation      0.49827288    Variance            0.24827586
+                            Skewness           0.43005695    Kurtosis            -1.9499559
+                            Uncorrected SS             12    Corrected SS               7.2
+                            Coeff Variation     124.56822    Std Error Mean      0.09097177
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     0.400000     Std Deviation            0.49827
+                                 Median   0.000000     Variance                 0.24828
+                                 Mode     0.000000     Range                    1.00000
+                                                       Interquartile Range      1.00000
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  4.396969    Pr > |t|    0.0001
+                                    Sign           M         6    Pr >= |M|   0.0005
+                                    Signed Rank    S        39    Pr >= |S|   0.0005
+
+
+                                                  Tests for Normality
+ 
+                              Test                  --Statistic---    ------p Value------
+
+                              Shapiro-Wilk          W     0.623559    Pr < W       <.0001
+                              Kolmogorov-Smirnov    D     0.388947    Pr > D      <0.0100
+                              Cramer-von Mises      W-Sq  0.930616    Pr > W-Sq   <0.0050
+                              Anderson-Darling      A-Sq  5.516820    Pr > A-Sq   <0.0050
+
+                                                Quantiles (Definition 5)
+
+                                                Level       Quantile
+                                                ----------  --------
+                                                100% Max           1
+                                                99%                1
+                                                95%                1
+                                                90%                1
+                                                75% Q3             1
+                                                50% Median         0
+                                                25% Q1             0
+                                                10%                0
+                                                5%                 0
+                                                1%                 0
+                                                0% Min             0
+
+                                                  Extreme Observations         
+
+                                               Lowest             Highest
+                                            Value       Obs     Value       Obs
+                                         --------  --------  --------  --------
+                                                0        29         1        16
+                                                0        28         1        17
+                                                0        27         1        22
+                                                0        26         1        25
+                                                0        24         1        30
+
+
+                                                The UNIVARIATE Procedure
+                                             Variable:  ChestPainType_Dummy
+
+                                                        Moments
+
+                            N                          30    Sum Weights                 30
+                            Mean                      0.3    Sum Observations             9
+                            Std Deviation       0.4660916    Variance            0.21724138
+                            Skewness           0.91950043    Kurtosis            -1.2421265
+                            Uncorrected SS              9    Corrected SS               6.3
+                            Coeff Variation    155.363867    Std Error Mean      0.08509629
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     0.300000     Std Deviation            0.46609
+                                 Median   0.000000     Variance                 0.21724
+                                 Mode     0.000000     Range                    1.00000
+                                                       Interquartile Range      1.00000
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  3.525418    Pr > |t|    0.0014
+                                    Sign           M       4.5    Pr >= |M|   0.0039
+                                    Signed Rank    S      22.5    Pr >= |S|   0.0039
+
+
+                                                  Tests for Normality
+ 
+                              Test                  --Statistic---    ------p Value------
+
+                              Shapiro-Wilk          W     0.577439    Pr < W       <.0001
+                              Kolmogorov-Smirnov    D     0.440099    Pr > D      <0.0100
+                              Cramer-von Mises      W-Sq  1.158122    Pr > W-Sq   <0.0050
+                              Anderson-Darling      A-Sq  6.393808    Pr > A-Sq   <0.0050
+
+                                                Quantiles (Definition 5)
+
+                                                Level       Quantile
+                                                ----------  --------
+                                                100% Max           1
+                                                99%                1
+                                                95%                1
+                                                90%                1
+                                                75% Q3             1
+                                                50% Median         0
+                                                25% Q1             0
+                                                10%                0
+                                                5%                 0
+                                                1%                 0
+                                                0% Min             0
+
+                                                  Extreme Observations         
+
+                                               Lowest             Highest
+                                            Value       Obs     Value       Obs
+                                         --------  --------  --------  --------
+                                                0        30         1        13
+                                                0        29         1        15
+                                                0        28         1        16
+                                                0        27         1        23
+                                                0        25         1        26
+
+
+                                                The UNIVARIATE Procedure
+                                            Variable:  ChestPainType_Dummy1
+
+                                                        Moments
+
+                            N                          30    Sum Weights                 30
+                            Mean                      0.2    Sum Observations             6
+                            Std Deviation       0.4068381    Variance            0.16551724
+                            Skewness           1.58013013    Kurtosis            0.52744709
+                            Uncorrected SS              6    Corrected SS               4.8
+                            Coeff Variation    203.419051    Std Error Mean      0.07427814
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     0.200000     Std Deviation            0.40684
+                                 Median   0.000000     Variance                 0.16552
+                                 Mode     0.000000     Range                    1.00000
+                                                       Interquartile Range      0.00000
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  2.692582    Pr > |t|    0.0117
+                                    Sign           M         3    Pr >= |M|   0.0313
+                                    Signed Rank    S      10.5    Pr >= |S|   0.0313
+
+
+                                                  Tests for Normality
+ 
+                              Test                  --Statistic---    ------p Value------
+
+                              Shapiro-Wilk          W     0.492160    Pr < W       <.0001
+                              Kolmogorov-Smirnov    D     0.488498    Pr > D      <0.0100
+                              Cramer-von Mises      W-Sq  1.522050    Pr > W-Sq   <0.0050
+                              Anderson-Darling      A-Sq  7.857287    Pr > A-Sq   <0.0050
+
+                                                Quantiles (Definition 5)
+
+                                                Level       Quantile
+                                                ----------  --------
+                                                100% Max           1
+                                                99%                1
+                                                95%                1
+                                                90%                1
+                                                75% Q3             0
+                                                50% Median         0
+                                                25% Q1             0
+                                                10%                0
+                                                5%                 0
+                                                1%                 0
+                                                0% Min             0
+
+                                                  Extreme Observations         
+
+                                               Lowest             Highest
+                                            Value       Obs     Value       Obs
+                                         --------  --------  --------  --------
+                                                0        30         1         8
+                                                0        29         1        12
+                                                0        28         1        14
+                                                0        27         1        20
+                                                0        26         1        25
+
+
+                                                The UNIVARIATE Procedure
+                                            Variable:  ChestPainType_Dummy2
+
+                                                        Moments
+
+                            N                          30    Sum Weights                 30
+                            Mean                      0.2    Sum Observations             6
+                            Std Deviation       0.4068381    Variance            0.16551724
+                            Skewness           1.58013013    Kurtosis            0.52744709
+                            Uncorrected SS              6    Corrected SS               4.8
+                            Coeff Variation    203.419051    Std Error Mean      0.07427814
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     0.200000     Std Deviation            0.40684
+                                 Median   0.000000     Variance                 0.16552
+                                 Mode     0.000000     Range                    1.00000
+                                                       Interquartile Range      0.00000
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  2.692582    Pr > |t|    0.0117
+                                    Sign           M         3    Pr >= |M|   0.0313
+                                    Signed Rank    S      10.5    Pr >= |S|   0.0313
+
+
+                                                  Tests for Normality
+ 
+                              Test                  --Statistic---    ------p Value------
+
+                              Shapiro-Wilk          W     0.492160    Pr < W       <.0001
+                              Kolmogorov-Smirnov    D     0.488498    Pr > D      <0.0100
+                              Cramer-von Mises      W-Sq  1.522050    Pr > W-Sq   <0.0050
+                              Anderson-Darling      A-Sq  7.857287    Pr > A-Sq   <0.0050
+
+                                                Quantiles (Definition 5)
+
+                                                Level       Quantile
+                                                ----------  --------
+                                                100% Max           1
+                                                99%                1
+                                                95%                1
+                                                90%                1
+                                                75% Q3             0
+                                                50% Median         0
+                                                25% Q1             0
+                                                10%                0
+                                                5%                 0
+                                                1%                 0
+                                                0% Min             0
+
+                                                  Extreme Observations         
+
+                                               Lowest             Highest
+                                            Value       Obs     Value       Obs
+                                         --------  --------  --------  --------
+                                                0        30         1        17
+                                                0        27         1        18
+                                                0        26         1        21
+                                                0        25         1        28
+                                                0        24         1        29
+
+                                                   The Jenner System               09:31 Sunday, December 13, 2026     4
+
+
+                                                The GRADBOOST Procedure
+
+Tuner Information
+
+  Model Type                       Gradient Boosting Tree
+  Tuner Objective Function         Average Square Error
+  Search Method                              GA
+  Maximum Evaluations                        50
+  Population Size                             5
+  Maximum Iterations                          2
+  Number of Convergence Iterations            4
+  Local Search                              Yes
+  Maximum Tuning Time in Seconds          36000
+  Validation Type                  Single Partition
+  Validation Partition Fraction             0.3
+  Number of Parallel Evaluations              4
+  Seed                                 20200101
+
+Tuner Results
+
+                                       Number                                                  Evaluation
+                 Maximum  Number of Variables Learning Sampling                        Average    Time in
+  Evaluation Tree Levels of Bins       to Try     Rate     Rate    Lasso    Ridge Square Error    Seconds
+           0           5      50           16      0.1      0.5        0        0     0.235576       0.15
+           5           5      54           16      0.1      0.5        0        0     0.235576       0.73
+           6           5      46           16      0.1      0.5        0        0     0.235576       0.78
+           8           5      50           16   0.1495      0.5        0        0     0.239166       0.73
+           1           3      86           13 0.917529 0.990293 2.214576 2.737805     0.242741       0.21
+           7           5      50           15      0.1      0.5        0        0     0.247339       0.73
+           2           7      38            6  0.63926 0.486303  7.90697  5.03943     0.247921       0.20
+           3           5      57            4 0.247959 0.676845 4.181014 1.439809     0.247921       0.20
+           4           4      68           12  0.30849 0.191182 5.175662 8.719203     0.247921       0.20
+
+Tuner Iteration History
+
+                                  Elapsed
+                             Best Time in
+  Iteration Evaluations Objective Seconds
+          0           1  0.235576    0.15
+          1           5  0.235576    0.36
+          2           9  0.235576    1.15
+
+Evaluation History
+
+                                                 Number                                                  Evaluation
+                           Maximum  Number of Variables Learning Sampling                        Average    Time in
+  Evaluation Iteration Tree Levels of Bins       to Try     Rate     Rate    Lasso    Ridge Square Error    Seconds
+           0         0           5      50           16      0.1      0.5        0        0     0.235576       0.15
+           1         1           3      86           13 0.917529 0.990293 2.214576 2.737805     0.242741       0.21
+           2         1           7      38            6  0.63926 0.486303  7.90697  5.03943     0.247921       0.20
+           3         1           5      57            4 0.247959 0.676845 4.181014 1.439809     0.247921       0.20
+           4         1           4      68           12  0.30849 0.191182 5.175662 8.719203     0.247921       0.20
+           5         2           5      54           16      0.1      0.5        0        0     0.235576       0.73
+           6         2           5      46           16      0.1      0.5        0        0     0.235576       0.78
+           7         2           5      50           15      0.1      0.5        0        0     0.247339       0.73
+           8         2           5      50           16   0.1495      0.5        0        0     0.239166       0.73
+
+Best Configuration
+
+  Evaluation                                0
+  Number of Variables to Try               16
+  Learning Rate                           0.1
+  Sampling Rate                           0.5
+  Lasso                                     0
+  Ridge                                     0
+  Number of Bins                           50
+  Maximum Tree Levels                       5
+  Average Square Error               0.235576
+
+Hyperparameter Importance
+
+                   Relative
+  Hyperparameter Importance
+  M                  1.0000
+  LEARNINGRATE       0.8802
+  LASSO              0.8802
+  RIDGE              0.8802
+  NBINS              0.5738
+  SUBSAMPLERATE      0.5738
+  MAXLEVEL           0.0234
+
+Tuner Summary
+
+  Initial Configuration Objective Value                0.235576
+  Best Configuration Objective Value                   0.235576
+  Worst Configuration Objective Value                  0.247921
+  Initial Configuration Evaluation Time in Seconds     0.149247
+  Best Configuration Evaluation Time in Seconds        0.149247
+  Number of Improved Configurations                           0
+  Number of Evaluated Configurations                          9
+  Total Tuning Time in Seconds                         1.147197
+  Parallel Tuning Speedup                              1.831184
+
+Tuner Task Timing
+
+  Task                        Seconds Percent
+  Model Training                 2.09   99.65
+  Model Scoring                  0.01    0.26
+  Total Objective Evaluations    2.10   99.91
+  Tuner                          0.00    0.09
+  Total CPU Time                 2.10  100.00
+
+Model Information
+
+  Number of Trees                         100
+  Learning Rate                           0.1
+  Subsampling Rate                        0.5
+  Number of Variables Per Split            16
+  Number of Bins                           50
+  Number of Input Variables                16
+  Maximum Number of Tree Nodes             11
+  Minimum Number of Tree Nodes              7
+  Maximum Number of Branches                2
+  Minimum Number of Branches                2
+  Maximum Depth                             4
+  Minimum Depth                             2
+  Maximum Number of Leaves                  6
+  Minimum Number of Leaves                  4
+  Maximum Leaf Size                        13
+  Minimum Leaf Size                         5
+  Seed                               20200101
+  Lasso (L1) penalty                        0
+  Ridge (L2) penalty                        0
+  Actual Number of Trees                  100
+  Average Number of Leaves               4.84
+
+Number of Observations
+
+                                     Training
+  Number of Observations Read              30
+  Number of Observations Used              30
+
+Variable Importance
+
+                                         Std
+                                         Dev   Relative
+  Variable             Importance Importance Importance
+  Oldpeak                  0.0694     0.2031     1.0000
+  Cholesterol              0.0387     0.1087     0.5581
+  MaxHR                    0.0321     0.0883     0.4625
+  RestingECG_dummy         0.0300     0.1392     0.4322
+  ST_Slope_dummy2          0.0265     0.1205     0.3817
+  ST_Slope_dummy           0.0176     0.0919     0.2532
+  RestingBP                0.0152     0.0915     0.2191
+  Age                      0.0138     0.0479     0.1982
+  RestingECG_dummy1        0.0134     0.0697     0.1928
+  FastingBS                0.0113     0.0504     0.1625
+  ChestPainType_Dummy2     0.0060     0.0420     0.0868
+  ChestPainType_Dummy1     0.0045     0.0233     0.0651
+  ST_Slope_dummy1          0.0003     0.0031     0.0049
+  RestingECG_dummy2        0.0002     0.0024     0.0035
+  ChestPainType_Dummy      0.0001     0.0007     0.0020
+  Sex                      0.0000     0.0000     0.0000
+
+Fit Statistics
+
+               Training          Training
+    Number      Average Misclassification Training
+  of Trees Square Error              Rate Log Loss
+         1       0.2328            0.2667    0.658
+         2       0.2200            0.2333    0.633
+         3       0.2103            0.2333    0.613
+         4       0.2046            0.2333    0.601
+         5       0.1949            0.1667    0.581
+         6       0.1812            0.2000    0.552
+         7       0.1713            0.0667    0.531
+         8       0.1605            0.1000    0.508
+         9       0.1513            0.0667    0.488
+        10       0.1408            0.0333    0.465
+        11       0.1311            0.0333    0.444
+        12       0.1189            0.0000    0.416
+        13       0.1157            0.0667    0.406
+        14       0.1034            0.0000    0.378
+        15       0.1012            0.0333    0.372
+        16       0.0941            0.0333    0.355
+        17       0.0893            0.0000    0.342
+        18       0.0849            0.0000    0.332
+        19       0.0791            0.0000    0.318
+        20       0.0775            0.0000    0.313
+        21       0.0757            0.0000    0.305
+        22       0.0749            0.0000    0.302
+        23       0.0693            0.0000    0.288
+        24       0.0677            0.0000    0.281
+        25       0.0646            0.0000    0.271
+        26       0.0593            0.0000    0.258
+        27       0.0548            0.0000    0.246
+        28       0.0523            0.0000    0.239
+        29       0.0505            0.0000    0.234
+        30       0.0497            0.0000    0.232
+        31       0.0466            0.0000    0.223
+        32       0.0440            0.0000    0.214
+        33       0.0409            0.0000    0.206
+        34       0.0385            0.0000    0.198
+        35       0.0369            0.0000    0.192
+        36       0.0361            0.0000    0.188
+        37       0.0331            0.0000    0.179
+        38       0.0310            0.0000    0.172
+        39       0.0294            0.0000    0.167
+        40       0.0278            0.0000    0.161
+        41       0.0259            0.0000    0.153
+        42       0.0241            0.0000    0.145
+        43       0.0222            0.0000    0.140
+        44       0.0207            0.0000    0.135
+        45       0.0198            0.0000    0.132
+        46       0.0196            0.0000    0.130
+        47       0.0185            0.0000    0.126
+        48       0.0168            0.0000    0.122
+        49       0.0163            0.0000    0.119
+        50       0.0149            0.0000    0.113
+        51       0.0142            0.0000    0.110
+        52       0.0137            0.0000    0.108
+        53       0.0128            0.0000    0.104
+        54       0.0126            0.0000    0.103
+        55       0.0131            0.0000    0.103
+        56       0.0130            0.0000    0.101
+        57       0.0136            0.0000    0.102
+        58       0.0124            0.0000    0.096
+        59       0.0113            0.0000    0.092
+        60       0.0114            0.0000    0.091
+        61       0.0107            0.0000    0.088
+        62       0.0101            0.0000    0.086
+        63       0.0099            0.0000    0.084
+        64       0.0090            0.0000    0.080
+        65       0.0090            0.0000    0.080
+        66       0.0095            0.0000    0.080
+        67       0.0097            0.0000    0.079
+        68       0.0101            0.0000    0.079
+        69       0.0091            0.0000    0.075
+        70       0.0082            0.0000    0.072
+        71       0.0079            0.0000    0.071
+        72       0.0081            0.0000    0.071
+        73       0.0080            0.0000    0.070
+        74       0.0073            0.0000    0.067
+        75       0.0077            0.0000    0.067
+        76       0.0079            0.0000    0.067
+        77       0.0073            0.0000    0.065
+        78       0.0063            0.0000    0.061
+        79       0.0068            0.0000    0.061
+        80       0.0059            0.0000    0.058
+        81       0.0064            0.0000    0.058
+        82       0.0066            0.0000    0.057
+        83       0.0067            0.0000    0.056
+        84       0.0058            0.0000    0.053
+        85       0.0054            0.0000    0.052
+        86       0.0051            0.0000    0.051
+        87       0.0046            0.0000    0.050
+        88       0.0043            0.0000    0.049
+        89       0.0045            0.0000    0.048
+        90       0.0049            0.0000    0.048
+        91       0.0049            0.0000    0.047
+        92       0.0052            0.0000    0.048
+        93       0.0054            0.0000    0.047
+        94       0.0052            0.0000    0.047
+        95       0.0046            0.0000    0.046
+        96       0.0047            0.0000    0.045
+        97       0.0051            0.0000    0.045
+        98       0.0055            0.0000    0.045
+        99       0.0049            0.0000    0.044
+       100       0.0044            0.0000    0.042
+
+Output CAS Tables
+
+  CAS                       Number     Number
+  Library Name             of Rows of Columns
+  CASUSER GRADBOOST_MODEL      868         11
+  CASUSER SCORE_AT_RUNTIME      30          3
+
