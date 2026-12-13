@@ -1,0 +1,129 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          /* sample rows standing in for CASUSER.HEART1 (same columns as the heart-failure dataset) */
+5          libname casuser ".";
+NOTE: Library CASUSER assigned path=..
+6          data casuser.heart1;
+7            length Sex $1 ChestPainType $3 RestingECG $6 ExerciseAngina $1 ST_Slope $4;
+8            input Age Sex $ ChestPainType $ RestingBP Cholesterol FastingBS RestingECG $ MaxHR ExerciseAngina $ Oldpeak ST_Slope $ HeartDisease;
+9            datalines;
+40         ;
+41         run;
+
+NOTE: The data set CASUSER.HEART1 has 30 observations and 12 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+42
+43         DATA CASUSER.HEART_Clean;
+44           SET CASUSER.HEART1;
+45
+46           IF Sex = "Y" THEN Sex = 1;
+47             ELSE Sex = 0;
+48
+49           IF ExerciseAngina = "Y" THEN ExerciseAngina = 1;
+50             ELSE ExerciseAngina = 0;
+51
+52           IF RestingECG = "LVH" THEN RestingECG_dummy = 1;
+53         	ELSE RestingECG_dummy = 0;
+54           IF RestingECG = "Normal" THEN RestingECG_dummy1 = 1;
+55         	ELSE RestingECG_dummy1 = 0;
+56           IF RestingECG = "ST" THEN RestingECG_dummy2 = 1;
+57         	ELSE RestingECG_dummy2 = 0;
+58
+59           IF ST_Slope = "Up" THEN ST_Slope_dummy = 1;
+60         	ELSE ST_Slope_dummy = 0;
+61           IF ST_Slope = "Down" THEN ST_Slope_dummy1 = 1;
+62         	ELSE ST_Slope_dummy1 = 0;
+63           IF ST_Slope = "Flat" THEN ST_Slope_dummy2 = 1;
+64         	ELSE ST_Slope_dummy2 = 0;
+65
+66           IF ChestPainType = "ASY" THEN ChestPainType_Dummy = 1;
+67         	ELSE ChestPainType_Dummy = 0;
+68           IF ChestPainType = "NAP" THEN ChestPainType_Dummy1 = 1;
+69         	ELSE ChestPainType_Dummy1 = 0;
+70           IF ChestPainType = "ATA" THEN ChestPainType_Dummy2 = 1;
+71         	ELSE ChestPainType_Dummy2 = 0;
+72         run;
+NOTE: Numeric values have been converted to character values at the places given by: (Line):(Column).
+      46:27   47:16   49:49   50:27
+
+NOTE: There were 30 observations read from the data set CASUSER.HEART1.
+NOTE: The data set CASUSER.HEART_CLEAN has 30 observations and 21 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+73
+74         data casuser.heart1;
+75         set CASUSER.HEART_Clean;
+76         drop RestingECG ST_Slope ChestPainType;
+77         run;
+
+NOTE: There were 30 observations read from the data set CASUSER.HEART_CLEAN.
+NOTE: The data set CASUSER.HEART1 has 30 observations and 18 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+78
+79         proc means n nmiss;
+80           var _numeric_;
+81
+82
+83         proc means;
+NOTE: PROCEDURE MEANS used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+84           var _numeric_;
+85
+86
+87         PROC UNIVARIATE PLOT NORMAL;
+NOTE: PROCEDURE MEANS used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+88
+89         proc sgplot;
+NOTE: PROCEDURE UNIVARIATE used (Total process time):
+      real time           1.68 seconds
+      cpu time            1.66 seconds
+      
+
+90           histogram Age;
+91           density Age;
+92         run;
+NOTE: Listing image output written to ./ods_output/sgplot.svg.
+NOTE: PROCEDURE SGPLOT used (Total process time):
+      real time           0.09 seconds
+      cpu time            0.09 seconds
+      
+
+93
+94         proc gradboost data=CASUSER.heart1 outmodel=CASUSER.gradboost_model;
+95            input Age RestingBP Cholesterol FastingBS MaxHR Oldpeak / level = interval;
+96            input Sex RestingECG_dummy RestingECG_dummy1 RestingECG_dummy2 ST_Slope_dummy
+97         	ST_Slope_dummy1 ST_Slope_dummy2 ChestPainType_Dummy ChestPainType_Dummy1
+98         	ChestPainType_Dummy2  / level = nominal;
+99            target HeartDisease /level=nominal;
+100           autotune popsize=5 maxiter=2 objective=ASE;
+101           output out=CASUSER.score_at_runtime;
+102           ods output FitStatistics=fit_at_runtime;
+103        run;
+NOTE: PROC GRADBOOST: the model store CASUSER.GRADBOOST_MODEL was written.
+NOTE: The data set CASUSER.GRADBOOST_MODEL has 868 observations and 11 variables.
+NOTE: The data set CASUSER.SCORE_AT_RUNTIME has 30 observations and 3 variables.
+NOTE: PROCEDURE GRADBOOST used (Total process time):
+      real time           1.51 seconds
+      cpu time            2.57 seconds
+      
+

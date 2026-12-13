@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_heart_cleaning",
+  "source_file": "test2.sas",
+  "source_blob_sha": "14853cc2c80fffa1f30270a37473d1c58ebd811d",
+  "source_commit": "010b69fa0ae9ac66a1651c16268686ce366c4979",
+  "notes": "Heart-failure cleaning, dummy coding, MEANS/UNIVARIATE/SGPLOT and GRADBOOST from test2.sas, unchanged; a 30-row datalines step stands in for CASUSER.HEART1."
+}
